@@ -3,7 +3,7 @@
 The official gemstone repository of the Diadem apps. Apps that use [@diademwom/repo-client](https://github.com/Shalar/repo-client), such as Calomir, can add it and install what it offers with one click. Every gemstone is checked against a signed list.
 
 **Index address:** `https://diademwom.github.io/Rawn/index.json`
-**Public key:** `ed25519:…` (published here once the signing key is set up)
+**Public key:** `ed25519:O3JxBO31D5sH0OhAZ0HIMmoBA1hJNdskyinAJGiNG8w=`
 
 In Calomir: Settings → System → Repositories → Add repository, then enter both values.
 
