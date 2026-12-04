@@ -1,0 +1,24 @@
+Artwork, themes and icons in this repository
+============================================
+
+Unless a gemstone states otherwise in its own folder, the original artwork, themes
+and icon packs in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+    Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers:
+
+  - packages/themes/**   theme documents (theme.json) and their images and icons,
+                         including the Calomir logo (icon-*.svg)
+  - packages/icons/**    icon packs and the icons in them
+
+You may share and adapt them for any purpose, including commercially, as long as
+you give appropriate credit ("Shalar / Rawn"), link to the licence, and indicate
+if changes were made.
+
+Code (widgets, scripts, workflows and tooling) is licensed under the MIT License
+in LICENSE.
+
+Copyright (c) 2026 Shalar

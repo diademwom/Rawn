@@ -25,4 +25,9 @@ Calomir ships both of these built in, so a Calomir instance shows them as **Buil
 
 ## Licence
 
-The calendar widget and the Calomir theme and logo come from [Calomir](https://github.com/Shalar/Calomir), and are under the GNU Affero General Public License 3.0 or later.
+This repository has two licences:
+
+- **Code** is under the [MIT License](LICENSE). That covers the widgets, scripts, workflows and tooling.
+- **Artwork, themes and icons** are under [CC BY 4.0](LICENSE-ASSETS), unless a gemstone's own folder says otherwise. That covers `packages/themes/` (including the Calomir logo) and `packages/icons/`. Credit them as "Shalar / Rawn".
+
+The calendar widget, the Calomir theme and the Calomir logo come from [Calomir](https://github.com/Shalar/Calomir), which is AGPL-3.0-or-later. Their author relicenses these copies under the terms above.
