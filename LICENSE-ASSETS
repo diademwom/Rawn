@@ -10,8 +10,7 @@ Attribution 4.0 International License (CC BY 4.0):
 
 This covers:
 
-  - packages/themes/**   theme documents (theme.json) and their images and icons,
-                         including the Calomir logo (icon-*.svg)
+  - packages/themes/**   theme documents (theme.json) and their images and icons
   - packages/icons/**    icon packs and the icons in them
 
 You may share and adapt them for any purpose, including commercially, as long as
