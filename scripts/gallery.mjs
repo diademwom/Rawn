@@ -2,7 +2,8 @@
 // Purpose: Builds the theme gallery for Rawn's site: public/themes/index.html, with each theme's screenshots copied
 //          from previews/themes/<id>/<version>/ to public/previews/themes/<id>/<version>/.
 // Usage: node scripts/gallery.mjs            (after `diadem-repo build`, before the Pages upload)
-// Notes: Whether a theme has dark and light modes comes from its theme.json. Screenshots are taken in diademwom/themes (scripts/screenshots.mjs) and pushed here; each version folder
+// Notes: Calomir's built-in theme isn't a gemstone, but diademwom/themes photographs it too (its shots.json says
+//        builtin): it's shown first, as built in. Whether a theme has dark and light modes comes from its theme.json. Screenshots are taken in diademwom/themes (scripts/screenshots.mjs) and pushed here; each version folder
 //        has shots.json listing them. A theme uses the screenshots of its published version, else its newest ones,
 //        else shows none. Titles and descriptions come from packages/themes/<id>/gemstone.json. The page is static:
 //        the data is written into it, and a small script switches modes and runs the full-size viewer. No network
@@ -52,6 +53,23 @@ for (const id of existsSync(packages) ? readdirSync(packages).sort() : []) {
   themes.push({ id, title: gemstone.title, description: gemstone.description ?? "", version: gemstone.version, shotsVersion: version ?? null, requires: gemstone.requires?.calomir ?? null, modes, twoModes, shots });
 }
 
+// Calomir's built-in theme: not a gemstone here, but photographed too (shots.json says builtin, with its own title
+// and description). It comes first.
+const previewsRoot = join(root, "previews", "themes");
+for (const id of existsSync(previewsRoot) ? readdirSync(previewsRoot).sort() : []) {
+  if (themes.some((theme) => theme.id === id)) continue;
+  const versions = readdirSync(join(previewsRoot, id)).filter((version) => existsSync(join(previewsRoot, id, version, "shots.json"))).sort(compareVersions);
+  const version = versions.at(-1);
+  const manifest = version === undefined ? undefined : readJson(join(previewsRoot, id, version, "shots.json"));
+  if (manifest?.builtin !== true) continue;
+  const target = join(out, "previews", "themes", id, version);
+  mkdirSync(target, { recursive: true });
+  cpSync(join(previewsRoot, id, version), target, { recursive: true });
+  const shots = manifest.shots.map((shot) => ({ ...shot, src: `../previews/themes/${id}/${version}/${shot.file}` }));
+  const modes = [...new Set(shots.map((shot) => shot.mode))];
+  themes.unshift({ id, title: manifest.title, description: manifest.description ?? "", version, shotsVersion: version, requires: null, modes, twoModes: modes.length > 1, shots, builtin: true });
+}
+
 function card(theme) {
   const find = (page, device, mode) => theme.shots.find((shot) => shot.page === page && shot.device === device && shot.mode === mode);
   const mode = theme.modes.includes("dark") ? "dark" : theme.modes[0];
@@ -72,7 +90,7 @@ function card(theme) {
     <div class="about">
       <div class="heading"><h2>${escape(theme.title)}</h2>${toggles}</div>
       <p>${escape(theme.description)}</p>
-      <p class="meta"><span class="chip">${escape(theme.id)} ${escape(theme.version)}</span>${theme.requires === null ? "" : ` <span class="chip">Calomir ${escape(theme.requires)} or later</span>`}${stale}</p>
+      <p class="meta">${theme.builtin === true ? `<span class="chip">Built into Calomir · no install needed</span>` : `<span class="chip">${escape(theme.id)} ${escape(theme.version)}</span>`}${theme.requires === null ? "" : ` <span class="chip">Calomir ${escape(theme.requires)} or later</span>`}${stale}</p>
     </div>
   </article>`;
 }
