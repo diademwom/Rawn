@@ -1,0 +1,44 @@
+{
+  "theme": "make-it-so",
+  "version": "1.0.2",
+  "title": "Make It So",
+  "calomir": "ghcr.io/shalar/calomir@sha256:4d4c1957507e6f1c0c17d756aac72a2b9fffdd8d206d89788b34faabdbc93582",
+  "shots": [
+    {
+      "file": "home-desktop-default.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "default",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 177048
+    },
+    {
+      "file": "settings-desktop-default.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "default",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 119842
+    },
+    {
+      "file": "home-phone-default.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "default",
+      "width": 824,
+      "height": 1678,
+      "bytes": 81126
+    },
+    {
+      "file": "settings-phone-default.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "default",
+      "width": 824,
+      "height": 1678,
+      "bytes": 80062
+    }
+  ]
+}

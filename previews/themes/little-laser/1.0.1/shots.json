@@ -1,0 +1,80 @@
+{
+  "theme": "little-laser",
+  "version": "1.0.1",
+  "title": "Little Laser",
+  "calomir": "ghcr.io/shalar/calomir@sha256:4d4c1957507e6f1c0c17d756aac72a2b9fffdd8d206d89788b34faabdbc93582",
+  "shots": [
+    {
+      "file": "home-desktop-dark.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 150062
+    },
+    {
+      "file": "settings-desktop-dark.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 93084
+    },
+    {
+      "file": "home-phone-dark.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 63174
+    },
+    {
+      "file": "settings-phone-dark.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 55742
+    },
+    {
+      "file": "home-desktop-light.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 155778
+    },
+    {
+      "file": "settings-desktop-light.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 119694
+    },
+    {
+      "file": "home-phone-light.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 65074
+    },
+    {
+      "file": "settings-phone-light.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 67750
+    }
+  ]
+}

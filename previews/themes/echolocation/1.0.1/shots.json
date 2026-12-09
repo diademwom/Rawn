@@ -1,0 +1,80 @@
+{
+  "theme": "echolocation",
+  "version": "1.0.1",
+  "title": "Echolocation",
+  "calomir": "ghcr.io/shalar/calomir@sha256:4d4c1957507e6f1c0c17d756aac72a2b9fffdd8d206d89788b34faabdbc93582",
+  "shots": [
+    {
+      "file": "home-desktop-dark.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 144500
+    },
+    {
+      "file": "settings-desktop-dark.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 90288
+    },
+    {
+      "file": "home-phone-dark.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 63562
+    },
+    {
+      "file": "settings-phone-dark.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 57066
+    },
+    {
+      "file": "home-desktop-light.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 149780
+    },
+    {
+      "file": "settings-desktop-light.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 117720
+    },
+    {
+      "file": "home-phone-light.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 65052
+    },
+    {
+      "file": "settings-phone-light.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 73462
+    }
+  ]
+}
