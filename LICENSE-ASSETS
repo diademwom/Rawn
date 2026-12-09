@@ -12,6 +12,9 @@ This covers:
 
   - packages/themes/**   theme documents (theme.json) and their images and icons
   - packages/icons/**    icon packs and the icons in them
+  - previews/**          screenshots of the themes (the made-up media in them included);
+                         the app logos shown in their menus belong to their owners and
+                         aren't covered
 
 You may share and adapt them for any purpose, including commercially, as long as
 you give appropriate credit ("Shalar / Rawn"), link to the licence, and indicate

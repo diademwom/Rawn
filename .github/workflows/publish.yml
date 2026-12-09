@@ -1,5 +1,7 @@
-# Builds, signs and publishes this gemstone repository to GitHub Pages.
-# Runs on every push to main and weekly, so the signed index is renewed before it expires.
+# Builds, signs and publishes this gemstone repository to GitHub Pages, with the theme gallery (themes/index.html,
+# from previews/ by scripts/gallery.mjs).
+# Runs on every push to main (diademwom/themes pushing new screenshots to previews/ included, so the gallery updates
+# at once) and weekly, so the signed index is renewed before it expires.
 # Needs: the DIADEM_REPO_KEY secret (from `npx @diademwom/repo-client keygen`) and Pages set to "GitHub Actions".
 name: Publish repository
 
@@ -35,6 +37,8 @@ jobs:
       - run: npx --yes @diademwom/repo-client@0.1.0 sign
         env:
           DIADEM_REPO_KEY: ${{ secrets.DIADEM_REPO_KEY }}
+      # The theme gallery and its screenshots: outside the signed index, so nothing a client installs changes.
+      - run: node scripts/gallery.mjs
       # One artifact name per attempt: re-running the job (with debug logging, say) uploads again, and deploy-pages
       # refuses a run holding two artifacts of the same name.
       - uses: actions/upload-pages-artifact@v4
