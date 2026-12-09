@@ -11,7 +11,7 @@
       "mode": "dark",
       "width": 2880,
       "height": 1800,
-      "bytes": 141098
+      "bytes": 172330
     },
     {
       "file": "settings-desktop-dark.webp",
@@ -20,7 +20,7 @@
       "mode": "dark",
       "width": 2880,
       "height": 1800,
-      "bytes": 89400
+      "bytes": 89390
     },
     {
       "file": "home-phone-dark.webp",
@@ -29,7 +29,7 @@
       "mode": "dark",
       "width": 824,
       "height": 1678,
-      "bytes": 63434
+      "bytes": 63100
     },
     {
       "file": "settings-phone-dark.webp",
@@ -47,7 +47,7 @@
       "mode": "light",
       "width": 2880,
       "height": 1800,
-      "bytes": 148192
+      "bytes": 181458
     },
     {
       "file": "settings-desktop-light.webp",
@@ -56,7 +56,7 @@
       "mode": "light",
       "width": 2880,
       "height": 1800,
-      "bytes": 108378
+      "bytes": 108344
     },
     {
       "file": "home-phone-light.webp",
@@ -65,7 +65,7 @@
       "mode": "light",
       "width": 824,
       "height": 1678,
-      "bytes": 66714
+      "bytes": 64584
     },
     {
       "file": "settings-phone-light.webp",

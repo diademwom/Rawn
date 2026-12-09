@@ -1,0 +1,82 @@
+{
+  "theme": "calomir",
+  "version": "1.1.0-alpha.14",
+  "title": "Calomir",
+  "builtin": true,
+  "description": "Calomir's own theme, built into every instance: a crimson accent on deep indigo, or on light grey in light mode. Solid cards.",
+  "calomir": "ghcr.io/shalar/calomir@sha256:4d4c1957507e6f1c0c17d756aac72a2b9fffdd8d206d89788b34faabdbc93582",
+  "shots": [
+    {
+      "file": "home-desktop-dark.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 173320
+    },
+    {
+      "file": "settings-desktop-dark.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "dark",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 92506
+    },
+    {
+      "file": "home-phone-dark.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 61220
+    },
+    {
+      "file": "settings-phone-dark.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "dark",
+      "width": 824,
+      "height": 1678,
+      "bytes": 58652
+    },
+    {
+      "file": "home-desktop-light.webp",
+      "page": "home",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 183952
+    },
+    {
+      "file": "settings-desktop-light.webp",
+      "page": "settings",
+      "device": "desktop",
+      "mode": "light",
+      "width": 2880,
+      "height": 1800,
+      "bytes": 109882
+    },
+    {
+      "file": "home-phone-light.webp",
+      "page": "home",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 66952
+    },
+    {
+      "file": "settings-phone-light.webp",
+      "page": "settings",
+      "device": "phone",
+      "mode": "light",
+      "width": 824,
+      "height": 1678,
+      "bytes": 71606
+    }
+  ]
+}
